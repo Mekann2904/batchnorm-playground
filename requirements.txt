@@ -1,0 +1,8 @@
+# /Users/mekann/github/batchnorm-playground/requirements.txt
+# Binderとローカルの最小依存をまとめたリスト。
+# demo.ipynbでインタラクティブ表示を動かすために存在する。
+# 関連ファイル: demo.ipynb, main.py, README.md
+numpy
+matplotlib
+ipympl
+ipywidgets

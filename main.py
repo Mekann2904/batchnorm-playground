@@ -1,3 +1,8 @@
+# /Users/mekann/github/batchnorm-playground/main.py
+# バッチ正規化のステップをアニメ表示するMatplotlibスクリプト。
+# クリックでStep1-4を切り替え、学習用の動的なデモを提供する。
+# 関連ファイル: demo.ipynb, requirements.txt, README.md
+
 import numpy as np
 import matplotlib as mpl
 import matplotlib.pyplot as plt
@@ -344,4 +349,3 @@ if __name__ == "__main__":
     x = make_non_gaussian_x(m=900, seed=0)
     demo = BatchNormMinimalDemo(x, gamma=1.6, beta=2.0, bins=90, frames=28, interval=18)
     demo.show()
-
